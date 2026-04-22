@@ -1,0 +1,7 @@
+Connection conn = DBConnection.getConnection();
+
+if (conn != null) {
+    System.out.println("Connected!");
+} else {
+    System.out.println("Failed!");
+}
